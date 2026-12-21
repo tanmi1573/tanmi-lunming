@@ -1,7 +1,5 @@
 坛醚论命 1.12.2 - 来源与适配说明
 
-2026-09-22 发布文案补记：维护者说明“易经杂说-起卦.png”来自南怀瑾《易经杂说》。具体版本、页码及公开再分发授权尚未提供；注明出处不表示取得公开再分发授权。本次仅补充仓库文档，不改变原有安装包、版本或哈希。详见 IMAGE-SOURCE.md。
-
 1.12.2：增加桌面 IPC 主窗口／主框架／本地页面校验、默认拒绝额外权限与子框架，安卓限制页面跳转和桥接页面。Python 升级为官方3.13.15嵌入包（SHA-256见runtime/python/BUILD-INFO.json），移除离线排盘不需要的 _ssl.pyd、_hashlib.pyd、libssl-3.dll、libcrypto-3.dll；SHA-256由Python内置实现提供。AI HTTPS 仍使用Electron／Android原生网络栈。历史OpenSSL许可保留仅为来源追溯。
 
 1.10.0：复用 iztro 独立天地人盘，支持各盘大限与流年；切盘建立独立历史快照，导出与 AI 绑定当前盘式。修正底层库重排后身宫摘要字段与宫内标记不一致；手机竖屏完整显示全部星曜、亮度、四化、流曜及年龄，提供三档字号。详见 ZIWEI-PLATES-RULES.md。
@@ -52,8 +50,7 @@ https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2024.pdf
 随机铜钱使用 Node crypto.randomInt(2)。时间种子模式使用 UTC ISO 毫秒时间、SHA-256 与18个位，不使用时间取模4的偏置方法；此模式可预测、可复现，非梅花时间法。
 安卓随机铜钱使用 Web Crypto getRandomValues 的独立位；系统时间模式使用 SubtleCrypto SHA-256，与桌面同版本种子映射一致。
 
-原版坛醚起卦_Windows_x64.exe 与 易经杂说-起卦.png 来自用户工作目录，未修改文件。
-原版程序在独立窗口启动。未取得原版程序及说明图片的源码或对外再分发许可证明；本个人构建保留用户已有文件，不把它们纳入上游 MIT 授权范围。对外发布前须取得相应授权或移除这些素材。安卓版不包含原 EXE，但包含说明图片。
+动爻的断法据南怀瑾《易经杂说》整理，卦例按动爻数归类。
 
 桌面界面：React、Lucide；运行环境：Electron、Python 3.13.15。
 安卓界面：共用 React、Lucide，运行于系统 WebView；Java 容器通过本地资源拦截提供离线页面，IndexedDB 保存记录，系统文档选择器负责导出。原 Windows EXE 不包含在 APK 中。

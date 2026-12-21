@@ -1,0 +1,4 @@
+出生地离线搜索使用 AreaCity 数据中的中国大陆区县名称与近似中心经度。
+来源 https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov
+数据版本 2025.251231.260403，2026-04-03，ok_geo.csv。
+经度仅供时间换算参考，可在排盘时自行修改。
