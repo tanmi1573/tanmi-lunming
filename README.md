@@ -8,9 +8,9 @@
 
 ## 下载与安装
 
-当前版本为 **v1.14.0**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.14.0/tanmi-lunming-1.14.0-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.14.0/tanmi-lunming-1.14.0-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.14.0)。
+当前版本为 **v1.15.2**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.15.2/tanmi-lunming-1.15.2-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.15.2/tanmi-lunming-1.15.2-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.15.2)。
 
-经过充分实践与同仁反馈，本次双端更新加入起卦人、自动保存与本地文件同步，统一八字与紫微命例，支持 AI 流式回复。[查看本次更新](RELEASE-v1.14.0.md)
+经过充分实践与同仁反馈，本次更新改进出生地检索和太阳时校正，新增出生资料备注、断事记事与八字专业细盘，优化双端记录中心和电脑紫微盘。[查看本次更新](RELEASE-v1.15.2.md)
 
 当前 EXE 未做商业代码签名，Windows 可能提示未知发布者；请核对下载来源和文件校验值，不需要关闭系统防护。
 
@@ -28,6 +28,10 @@
 **使用与保存**
 
 六爻和梅花共用卦例库，八字和紫微共用命例库。三个模块分别记住自动保存开关。首次升级时，已有历史会转入保存区，保留已保存的名称和笔记。未署名的旧卦例归入「本人」。
+
+在八字或紫微的出生资料中点「选择出生地」，搜索并选中地区后，再选平太阳时或真太阳时。出生资料末尾的备注供补充背景，排盘后可另写记事和复盘笔记。普通导出图片会显示出生地和备注，分享前可选择隐藏。自动组装的 AI 盘面资料不包含出生地和备注。
+
+八字「专业细盘」可依次选择大运、流年和流月，与原局对照。记录中心的 Windows 版支持在同一页按住 Shift 连续勾选，手机版保留单条操作。
 
 **跨设备同步**
 
@@ -137,7 +141,7 @@ API Key 使用 Windows 系统密钥保护或 Android Keystore 加密保存。普
 
 Windows 的个人数据位于 `%APPDATA%\san-shi-paipan`。完整本机备份时，先退出软件，再复制整个目录；仅复制 EXE 不会迁移历史。更换设备后 API Key 需要重新填写。
 
-安卓卸载应用或清除应用数据会删除本机记录。换机建议使用「记录中心 → 数据管理」。如只迁移单个列表，请在各模块的「历史记录」「命例保存」或「卦象保存」中导出 JSON，在新设备选择「导入 JSON」并确认。重复编号会跳过。每个文件最多 8 MB，可按页或筛选后导出。排盘结果页导出的展示文件不能用于恢复命例。
+安卓卸载应用或清除应用数据会删除本机记录。换机建议使用「记录中心 → 数据管理」。如只迁移单个列表，请在各模块的「历史记录」「命例保存」或「卦象保存」中导出 JSON，在新设备选择「导入 JSON」并确认。重复编号会跳过。每个文件最多 16 MB，可按页或筛选后导出。排盘结果页导出的展示文件不能用于恢复命例。
 
 ## 排盘约定
 
