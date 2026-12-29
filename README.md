@@ -8,9 +8,9 @@
 
 ## 下载与安装
 
-当前版本为 **v1.15.2**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.15.2/tanmi-lunming-1.15.2-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.15.2/tanmi-lunming-1.15.2-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.15.2)。
+当前版本为 **v1.16.0**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.0/tanmi-lunming-1.16.0-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.0/tanmi-lunming-1.16.0-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.16.0)。
 
-经过充分实践与同仁反馈，本次更新改进出生地检索和太阳时校正，新增出生资料备注、断事记事与八字专业细盘，优化双端记录中心和电脑紫微盘。[查看本次更新](RELEASE-v1.15.2.md)
+经过充分实践与同仁反馈，本次更新将同一命例的不同排盘版本收在一行，支持展开对照、预览合并笔记和整组导出，并修复电脑端部分紫微盘反复闪烁的问题。[查看本次更新](RELEASE-v1.16.0.md)
 
 当前 EXE 未做商业代码签名，Windows 可能提示未知发布者；请核对下载来源和文件校验值，不需要关闭系统防护。
 
