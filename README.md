@@ -8,9 +8,9 @@
 
 ## 下载与安装
 
-当前版本为 **v1.16.0**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.0/tanmi-lunming-1.16.0-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.0/tanmi-lunming-1.16.0-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.16.0)。
+当前版本为 **v1.16.1**。下载 [Windows x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.1/tanmi-lunming-1.16.1-windows-x64.exe) 或 [Android 安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.16.1/tanmi-lunming-1.16.1-android.apk)，也可查看[发布说明与 SHA-256 校验文件](https://github.com/tanmi1573/tanmi-lunming/releases/tag/v1.16.1)。
 
-经过充分实践与同仁反馈，本次更新将同一命例的不同排盘版本收在一行，支持展开对照、预览合并笔记和整组导出，并修复电脑端部分紫微盘反复闪烁的问题。[查看本次更新](RELEASE-v1.16.0.md)
+经过充分实践与同仁反馈，坛醚论命 v1.16.1 精简了 Windows 和 Android 的排盘界面，优化了 AI 追问时的提示，修复了 Windows 端 AI 设置页错位的问题。[查看本次更新](RELEASE-v1.16.1.md)
 
 当前 EXE 未做商业代码签名，Windows 可能提示未知发布者；请核对下载来源和文件校验值，不需要关闭系统防护。
 
